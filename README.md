@@ -51,8 +51,8 @@ merged by the author. That shapes the process more than the stack does:
   changes through a pull request.
 - Every pull request is reviewed independently of the session that wrote it:
   by a local reviewer agent before the push, and on GitHub after the PR opens
-  by cubic (on every push) and CodeRabbit (once). None of them blocks the
-  merge; the author decides.
+  by cubic (on every push, as long as its free plan allows; see D42) and
+  CodeRabbit (once). None of them blocks the merge; the author decides.
 - Every significant decision is recorded with its reasoning and its cost in
   `docs/DECISIONS.md`. The history is meant to be read, not just the code.
 - Claude Code hooks (`.claude/settings.json`) run the API typecheck and tests

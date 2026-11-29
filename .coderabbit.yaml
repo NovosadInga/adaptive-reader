@@ -4,7 +4,8 @@
 # agent, run through `/review-pr` before the pull request is opened. The second
 # happens on GitHub afterwards, in another process, with no access to the
 # session that wrote the code, and two services do it (D42): cubic reviews
-# every push by itself, and CodeRabbit is called once with
+# every push by itself, as long as its free fair-use limit allows (the limit
+# is unconfirmed, see D42), and CodeRabbit is called once with
 # `@coderabbitai review` right after the pull request opens. None of them
 # blocks a merge — the author decides.
 #
