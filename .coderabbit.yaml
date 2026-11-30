@@ -1,10 +1,13 @@
-# CodeRabbit review configuration (D34).
+# CodeRabbit review configuration (D34, D42).
 #
-# CodeRabbit is the second reviewer required by D28. The first is the local
-# `code-reviewer` agent, run through `/review-pr` before the pull request is
-# opened; this one runs afterwards, in another process, with no access to the
-# session that wrote the code. Neither of them blocks a merge — the author
-# decides.
+# D28 asks for two independent reviews. The first is the local `code-reviewer`
+# agent, run through `/review-pr` before the pull request is opened. The second
+# happens on GitHub afterwards, in another process, with no access to the
+# session that wrote the code, and two services do it (D42): cubic reviews
+# every push by itself, as long as its free fair-use limit allows (the limit
+# is unconfirmed, see D42), and CodeRabbit is called once with
+# `@coderabbitai review` right after the pull request opens. None of them
+# blocks a merge — the author decides.
 #
 # The review criteria below are a working summary. The decisions themselves
 # live in `docs/DECISIONS.md`, which stays the source of truth; CodeRabbit
